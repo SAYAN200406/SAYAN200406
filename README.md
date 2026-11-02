@@ -1,5 +1,11 @@
 ## Hi there 👋
+I am an Information Technology student at Heritage Institute of Technology, Kolkata , passionate about technology, software development, and problem-solving.
 
+I am currently aspiring to become a Full Stack Developer and building my foundation in programming, web development, databases, and modern software technologies. I enjoy learning by working on projects, exploring new technologies, and turning ideas into practical solutions.
+
+My goal is to continuously improve my technical skills, strengthen my problem-solving abilities, and build impactful projects that solve real-world problems.
+
+🚀 Aspiring Full Stack Developer | IT Student | Tech Enthusiast | Lifelong Learner
 <!--
 **SAYAN200406/SAYAN200406** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
